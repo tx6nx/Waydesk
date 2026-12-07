@@ -1,6 +1,8 @@
-# Waydesk
+<h1 align="center">Waydesk</h1>
 
-Experimental Windows desktop canvas, Version 0.6.0.
+<p align="center">
+  Experimental Windows desktop application.
+</p>
 
  <p align="center">
   <a href="https://github.com/tx6nx/Waydesk/releases">
@@ -9,10 +11,15 @@ Experimental Windows desktop canvas, Version 0.6.0.
 </p>
 
 <p align="center">
-  Windows x64 • Portable • No installation required
+  • Windows x64 • Portable •
 </p>
 
-![Waydesk logo](Waydesk.png)
+<p align="center">
+  <img src="Waydesk.png" alt="Waydesk Logo" width="150">
+</p>
 
-## Status
-Experimental; Windows compilation and runtime have not been verified in the source preparation environment. No installer or signed binary is included. Existing V0.5 limitations remain.
+<h1 align="center">Waydesk</h1>
+
+<p align="center">
+  <i>Your desktop, reimagined.</i>
+</p>
